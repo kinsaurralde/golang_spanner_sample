@@ -1,0 +1,3 @@
+[submodule "local-deps/google-cloud-go-kinsaurralde"]
+	path = local-deps/google-cloud-go-kinsaurralde
+	url = https://github.com/kinsaurralde/google-cloud-go
